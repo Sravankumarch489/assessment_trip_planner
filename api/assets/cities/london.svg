@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">London</title><desc id="desc">A stylised sunset illustration of London with Big Ben and the London Eye.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172554"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#fb923c"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1e3a5f"/><stop offset="1" stop-color="#0f172a"/></linearGradient></defs>
+  <rect width="1200" height="800" rx="42" fill="url(#sky)"/><circle cx="930" cy="160" r="76" fill="#fde68a" opacity=".9"/><circle cx="930" cy="160" r="108" fill="none" stroke="#fde68a" stroke-opacity=".2" stroke-width="16"/>
+  <path d="M0 565h1200v235H0z" fill="url(#water)"/><path d="M0 625c180-35 260 35 430 0s260-35 430 0 220 28 340-4v179H0z" fill="#0b2440" opacity=".7"/>
+  <g fill="#111827"><path d="M160 565V395h42v-38h30v38h42v170z"/><path d="M215 357l13-72 13 72z"/><path d="M202 320h52v12h-52z"/><path d="M195 430h50v14h-50z"/><path d="M175 475h90v12h-90z"/><path d="M180 515h80v12h-80z"/><path d="M610 565V450h135v115z"/><path d="M645 450v-70h65v70z"/><path d="M670 380v-45h16v45z"/><path d="M655 334h46v12h-46z"/><path d="M800 565V430h22v-38h22v38h45v135z"/><path d="M832 392l16-80 16 80z"/><path d="M790 480h112v12H790z"/><path d="M930 565V435h28v-50h16v50h45v130z"/></g>
+  <g fill="none" stroke="#e2e8f0" stroke-width="7" opacity=".75"><circle cx="1010" cy="500" r="82"/><path d="M1010 418v164M928 500h164M952 442l116 116M1068 442L952 558"/><path d="M1010 582v-22"/></g>
+  <rect x="54" y="54" width="250" height="62" rx="31" fill="#ffffff" fill-opacity=".16"/><text x="88" y="96" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="4">LONDON</text>
+</svg>

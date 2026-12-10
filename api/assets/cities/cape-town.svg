@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Cape Town</title><desc id="desc">A sunset illustration of Cape Town with Table Mountain and the ocean.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4c1d95"/><stop offset=".5" stop-color="#db2777"/><stop offset="1" stop-color="#fb923c"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#155e75"/><stop offset="1" stop-color="#082f49"/></linearGradient></defs>
+  <rect width="1200" height="800" rx="42" fill="url(#sky)"/><circle cx="925" cy="205" r="92" fill="#fed7aa" opacity=".86"/><path d="M0 520h1200v280H0z" fill="url(#sea)"/><path d="M0 530L130 450l100 52 200-270 180 180 100-65 200 140 290-115v248H0z" fill="#172033"/><path d="M170 502l260-270 185 180 105-68 150 118z" fill="#243047"/><path d="M420 236q25-20 52 0l-12 35h-28z" fill="#334155"/>
+  <g fill="#fde68a" opacity=".75"><circle cx="220" cy="560" r="5"/><circle cx="285" cy="590" r="4"/><circle cx="350" cy="548" r="5"/><circle cx="760" cy="580" r="4"/><circle cx="840" cy="545" r="5"/><circle cx="1010" cy="600" r="4"/></g><path d="M0 650c170-28 310 38 480 0s300-28 430 2 210 18 290-2" fill="none" stroke="#67e8f9" stroke-width="8" opacity=".48"/>
+  <g fill="#0f172a"><path d="M830 570v-125h18v-36l18-28 18 28v36h18v125z"/><path d="M866 381v-58M842 345h48"/><path d="M800 570h130"/></g>
+  <rect x="54" y="54" width="310" height="62" rx="31" fill="#1e1b4b" fill-opacity=".24"/><text x="88" y="96" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="4">CAPE TOWN</text>
+</svg>
